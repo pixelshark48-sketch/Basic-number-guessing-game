@@ -1,0 +1,30 @@
+a=483
+
+def check_guess():
+    guess = int(input('Enter your guess (3-digit number): '))
+
+    if guess == a:
+        print('Yes, you are right! Good job 🎉')
+        return True   
+
+    if 480 < guess < 490:
+        print('Very very close')
+    elif 450 < guess < 500:
+        print('You are very close')
+    elif 400 <= guess <= 550:
+        print('You are getting closer')
+    elif 300 <= guess < 400 or 550 < guess <= 650:
+        print('You are a bit far away')
+    elif 200 <= guess < 300 or 650 < guess <= 750:
+        print('You are far away')
+    elif 100 <= guess < 200 or 750 < guess <= 999:
+        print('You are really far away')
+    else:
+        print('Enter a valid 3-digit number')
+
+    return False   
+
+
+while True:
+    if check_guess():
+        break
